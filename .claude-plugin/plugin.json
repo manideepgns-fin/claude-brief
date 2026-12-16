@@ -1,0 +1,11 @@
+{
+  "name": "brief",
+  "displayName": "Brief",
+  "version": "1.0.0",
+  "description": "An output style for Claude Code: the answer first, then the decisions that need you, then a short status. Short questions get short answers.",
+  "author": { "name": "Manideep GNS", "url": "https://github.com/manideepgns-fin" },
+  "repository": "https://github.com/manideepgns-fin/claude-brief",
+  "homepage": "https://github.com/manideepgns-fin/claude-brief",
+  "license": "MIT",
+  "keywords": ["output-style", "concise", "bluf", "status", "decisions"]
+}

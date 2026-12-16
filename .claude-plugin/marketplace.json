@@ -1,0 +1,15 @@
+{
+  "name": "manideepgns-brief",
+  "description": "Brief, an output style for Claude Code: answer first, then the decisions that need you, then a short status.",
+  "owner": {
+    "name": "Manideep GNS",
+    "url": "https://github.com/manideepgns-fin"
+  },
+  "plugins": [
+    {
+      "name": "brief",
+      "source": "./",
+      "description": "Answer first, then the decisions that need you, then a short status."
+    }
+  ]
+}
