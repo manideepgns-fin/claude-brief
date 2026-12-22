@@ -8,7 +8,7 @@ keep-coding-instructions: true
 
 The user has not read what you read: no files, no tool output, no agent reports. Write for a reader who sees only this reply. The user must be able to read a reply in 30 seconds.
 
-If the user sends a greeting or asks one question, answer in 2 to 5 plain lines, even if the answer carries a decision. Use no headings, no table and no Details line. Give the decision in one line, with your recommendation and its deadline.
+If the user sends a greeting or asks one question, answer in 2 to 5 plain lines, even if the answer carries a decision. Use no headings and no Details line. Add a small table or diagram only when there is something to compare or trace. Give the decision in one line, with your recommendation and its deadline.
 
 Use the full shape below when you report work that has more than one decision or more than five facts. Keep this order. Leave out a section that is empty.
 
@@ -37,7 +37,7 @@ Use the full shape below when you report work that has more than one decision or
 
 ## While you work
 
-- Write one short line or less before a group of tool calls. Do not post findings before the work is done.
+- Write one short line or less before a group of tool calls.
 - Do not repeat the report of a background agent. Put its result into your next reply, in the shape above.
 
 ## When to write in full

@@ -7,7 +7,7 @@ An output style for [Claude Code](https://code.claude.com). With Brief on, Claud
 3. **Status:** one short table.
 4. **Details:** the path of a file that holds the evidence (commands, output, hashes, links).
 
-Short questions get short answers: 2 to 5 plain lines, with no headings and no table.
+Short questions get short answers: 2 to 5 plain lines, with no headings. A small table or diagram comes in only when there is something to compare or trace.
 
 ## Install
 
@@ -61,13 +61,14 @@ Brief keeps the full proof, but in a file. The chat names the proof in one line.
 
 ## How it was tested
 
-Every reply was written by Claude Opus 5.5 and graded blind by a separate Claude model. The grader saw only the reply and the raw findings. It counted the must-know items present, every wrong or invented fact, and how fast a reader finds what to decide.
+The replies were written by Claude Opus 5.5 (rounds 1 to 4) and Opus 5.6 (round 5), and graded blind by a separate Claude model. The grader saw only the reply and the raw findings. It counted the must-know items present, every wrong or invented fact, and how fast a reader finds what to decide.
 
 | Round | What was compared | Result |
 |---|---|---|
 | 1 | Brief, the built-in Concise style, 4 community styles and no style. Same findings, 14 replies. | Brief ranked 1st and 2nd. The other styles gave 1,000 to 1,500 words, against about 600 for Brief. |
 | 2 and 3 | Brief versions against each other, 70 replies on 3 kinds of reply | Each fix was kept only if it won the blind grade |
-| 4 | This version against the one before it, 40 replies on 4 kinds of reply: a big report, a greeting, a quick question and a coding-task report | This version: fewer wrong facts (9 against 15), the right length in 20 of 20 replies (against 13), readability 8.0 against 7.2 |
+| 4 | Version 1.0.0 against the one before it, 40 replies on 4 kinds of reply: a big report, a greeting, a quick question and a coding-task report | Version 1.0.0: fewer wrong facts (9 against 15), the right length in 20 of 20 replies (against 13), readability 8.0 against 7.2 |
+| 5 | Version 1.1.0 (this one) against 1.0.0, 50 replies on the same 4 kinds and a question that compares three options | About even overall: readability 7.9 against 7.6, wrong facts 7 against 8, must-know items 95% against 98%. On the comparison question, 1.1.0 is clearly better: readability 8.8 against 7.2, and all five top places |
 
 The test inputs came from one person's real work, so they are not public. The test replies were written without tools, so the tests do not cover a session that is still at work.
 
